@@ -1,0 +1,5 @@
+#eslcudi cache e temporanei
+.cache/
+*.log
+*.o
+*.out
